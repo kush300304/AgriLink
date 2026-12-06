@@ -222,7 +222,7 @@ AgriLink/
 - Passwords are hashed with `bcrypt`; the password field is excluded from query results by default and never returned by the API.
 - Auth tokens are stored in `httpOnly` cookies and signed with `JWT_SECRET`.
 
-> If you previously committed real credentials to this repo's history, **rotate them** (database password and `JWT_SECRET`).
+> An early commit (`50f48a5`, August 2024) included a `config.env` with real values. The database password and `JWT_SECRET` from that commit have since been rotated and no longer work.
 
 ## License
 
